@@ -1,0 +1,16 @@
+<div style="text-align:center; margin-top: 50px; font-family: Arial, sans-serif;">
+  <h1>Laboratorio 2: Consumo de Servicio REST</h1>
+  <hr>
+
+  <div *ngIf="productoIndividual" style="border: 2px solid #4CAF50; padding: 20px; display: inline-block; border-radius: 10px;">
+    <h2 style="color: #2c3e50;">Detalles del Producto Real</h2>
+    <p><strong>ID:</strong> {{ productoIndividual.id }}</p>
+    <p><strong>Nombre:</strong> {{ productoIndividual.nombre }}</p>
+    <p><strong>Precio:</strong> ${{ productoIndividual.precio }}</p>
+    <p style="color: green;"><strong>Estado:</strong> Conexión Exitosa</p>
+  </div>
+
+  <div *ngIf="!productoIndividual">
+    <p>Cargando datos desde el servidor (Puerto 3080)...</p>
+  </div>
+</div>
